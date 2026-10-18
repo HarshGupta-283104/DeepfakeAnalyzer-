@@ -1,5 +1,4 @@
 # deepfake-analyzer
-
 Interactive FastAPI, web UI, and CLI app for screening images and videos for
 possible deepfake, synthetic media, or manipulation risk.
 
